@@ -1,0 +1,1 @@
+- [Deployment Python environment](deployment-python-env.md) — dev `.venv` never ships to production; the Python module + build-time venv creation are required for publishing.
