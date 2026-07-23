@@ -4,7 +4,7 @@ channel = "stable-25_05"
 run = "source .venv/bin/activate && python app.py"
 
 [deployment]
-run = ["python", "app.py"]
+run = ["bash", "-c", "export HF_HOME=$PWD/.hf_cache && exec .venv/bin/python app.py"]
 deploymentTarget = "autoscale"
 build = ["bash", "build.sh"]
 

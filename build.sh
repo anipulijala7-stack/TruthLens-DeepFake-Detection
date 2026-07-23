@@ -1,6 +1,9 @@
 #!/bin/bash
 set -e
 
-echo "Installing dependencies..."
-pip install --break-system-packages -r requirements.txt
+export HF_HOME="$PWD/.hf_cache"
+
+echo "Pre-downloading model from HuggingFace Hub..."
+.venv/bin/python -c "import model_setup; print('Model ready at', model_setup.paths['deepfake_detector.keras'])"
+
 echo "Build complete."
