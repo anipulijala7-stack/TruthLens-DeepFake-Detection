@@ -7,11 +7,11 @@ echo "Creating virtual environment..."
 if command -v uv >/dev/null 2>&1; then
   uv venv .venv --allow-existing
   echo "Installing dependencies with uv..."
-  uv pip install --python .venv/bin/python -r requirements.txt
+  uv pip install --python .venv/bin/python -r requirements-app.txt
 else
   python3 -m venv .venv
   echo "Installing dependencies with pip..."
-  .venv/bin/pip install -r requirements.txt
+  .venv/bin/pip install -r requirements-app.txt
 fi
 
 echo "Pre-downloading model from HuggingFace Hub..."
