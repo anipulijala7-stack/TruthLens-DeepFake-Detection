@@ -6,6 +6,7 @@ run = "source .venv/bin/activate && python app.py"
 [deployment]
 run = ["bash", "-c", "source .venv/bin/activate && python app.py"]
 deploymentTarget = "autoscale"
+build = ["bash", "-c", "uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt"]
 
 [workflows]
 runButton = "Project"
