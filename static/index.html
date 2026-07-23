@@ -448,6 +448,204 @@
     padding-top: 20px;
     border-top: 1px solid var(--border);
   }
+
+  /* ── HOME SECTION ─────────────────────────────────────── */
+  .home-hero {
+    text-align: center;
+    padding: 36px 0 40px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 40px;
+  }
+  .home-hero-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.3em;
+    color: var(--dim);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .home-hero-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.4rem, 4vw, 2.2rem);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.25;
+    margin-bottom: 18px;
+  }
+  .home-hero-title em {
+    color: var(--green);
+    font-style: normal;
+    text-shadow: 0 0 16px var(--green-glow);
+  }
+  .home-hero-sub {
+    max-width: 620px;
+    margin: 0 auto;
+    font-size: 0.82rem;
+    line-height: 1.85;
+    color: var(--text);
+    opacity: 0.8;
+  }
+
+  .home-cta-btn {
+    margin-top: 28px;
+    padding: 12px 36px;
+    background: transparent;
+    border: 1px solid var(--green);
+    color: var(--green);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.2s;
+  }
+  .home-cta-btn:hover {
+    background: var(--green);
+    color: #000;
+    box-shadow: 0 0 24px var(--green-glow);
+  }
+
+  .home-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-bottom: 40px;
+  }
+  .stat-cell {
+    background: var(--panel);
+    padding: 24px 20px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.9rem;
+    font-weight: 900;
+    color: var(--green);
+    text-shadow: 0 0 14px var(--green-glow);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .stat-label {
+    font-size: 0.67rem;
+    letter-spacing: 0.15em;
+    color: var(--dim);
+    text-transform: uppercase;
+  }
+
+  .home-section-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: var(--green);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .threat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .threat-card {
+    background: #030d05;
+    border: 1px solid var(--border);
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .threat-card::after {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 3px;
+    background: var(--red);
+    box-shadow: 0 0 10px var(--red-glow);
+  }
+  .threat-card-icon {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  .threat-card-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #fff;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .threat-card-body {
+    font-size: 0.77rem;
+    line-height: 1.75;
+    color: var(--text);
+    opacity: 0.75;
+  }
+
+  .mission-block {
+    background: #030d05;
+    border: 1px solid var(--border);
+    padding: 28px 32px;
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .mission-block::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--green), transparent);
+  }
+  .mission-block p {
+    font-size: 0.82rem;
+    line-height: 1.9;
+    color: var(--text);
+    opacity: 0.85;
+    margin-bottom: 14px;
+  }
+  .mission-block p:last-child { margin-bottom: 0; }
+  .mission-block strong { color: var(--green); font-weight: normal; }
+
+  .how-it-works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .how-step {
+    background: #030d05;
+    border: 1px solid var(--border);
+    padding: 20px;
+    text-align: center;
+  }
+  .how-step-num {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--border);
+    margin-bottom: 10px;
+    display: block;
+  }
+  .how-step-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--green);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .how-step-body {
+    font-size: 0.75rem;
+    line-height: 1.7;
+    color: var(--dim);
+  }
 </style>
 </head>
 <body>
@@ -460,12 +658,147 @@
   </header>
 
   <div class="tabs">
-    <button class="tab-btn active" onclick="switchTab('analyze')">◈ Analyze</button>
-    <button class="tab-btn" onclick="switchTab('quiz')">◉ Quiz Mode</button>
+    <button class="tab-btn active" onclick="switchTab('home', this)">⌂ Home</button>
+    <button class="tab-btn" onclick="switchTab('analyze', this)">◈ Analyze</button>
+    <button class="tab-btn" onclick="switchTab('quiz', this)">◉ Quiz Mode</button>
+  </div>
+
+  <!-- HOME SECTION -->
+  <div id="section-home" class="section active">
+    <div class="panel">
+
+      <div class="home-hero">
+        <div class="home-hero-label">// threat intelligence brief</div>
+        <h1 class="home-hero-title">Deepfakes Are <em>Rewriting Reality</em>.<br>We Built a Tool to Fight Back.</h1>
+        <p class="home-hero-sub">
+          Synthetic media generated by AI is flooding the internet at an unprecedented scale —
+          weaponised for disinformation, fraud, and the erosion of trust. Deep Detect uses a
+          convolutional neural network trained on thousands of real and AI-generated images to
+          expose what the human eye can no longer catch.
+        </p>
+        <button class="home-cta-btn" onclick="switchTab('analyze', document.querySelectorAll('.tab-btn')[1])">
+          ▶ Start Analyzing
+        </button>
+      </div>
+
+      <!-- Stats bar -->
+      <div class="home-stats">
+        <div class="stat-cell">
+          <span class="stat-num">500M+</span>
+          <span class="stat-label">Deepfakes online in 2024</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-num">900%</span>
+          <span class="stat-label">Rise since 2019</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-num">96%</span>
+          <span class="stat-label">Target women non-consensually</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-num">$25B</span>
+          <span class="stat-label">Projected fraud losses by 2027</span>
+        </div>
+      </div>
+
+      <!-- Threat landscape -->
+      <div class="home-section-title">// threat landscape</div>
+      <div class="threat-grid">
+        <div class="threat-card">
+          <div class="threat-card-icon">📰</div>
+          <div class="threat-card-title">Disinformation Campaigns</div>
+          <div class="threat-card-body">
+            AI-generated video and audio of world leaders, politicians, and public figures is routinely used to spread false narratives and manipulate elections. Millions share synthetic media believing it to be real.
+          </div>
+        </div>
+        <div class="threat-card">
+          <div class="threat-card-icon">💸</div>
+          <div class="threat-card-title">Financial Fraud</div>
+          <div class="threat-card-body">
+            Voice and face cloning lets criminals impersonate CEOs and family members in real-time video calls. In 2024 alone, a single deepfake video call defrauded a company out of $25 million.
+          </div>
+        </div>
+        <div class="threat-card">
+          <div class="threat-card-icon">🪪</div>
+          <div class="threat-card-title">Identity Theft</div>
+          <div class="threat-card-body">
+            Synthetic faces bypass KYC (Know Your Customer) checks at banks and exchanges, enabling criminals to open accounts, launder money, and commit fraud under entirely fictional identities.
+          </div>
+        </div>
+        <div class="threat-card">
+          <div class="threat-card-icon">⚖️</div>
+          <div class="threat-card-title">Non-Consensual Imagery</div>
+          <div class="threat-card-body">
+            Deepfake pornography is a growing epidemic targeting private individuals, celebrities, and minors. It causes severe psychological harm and is now criminalised in dozens of jurisdictions worldwide.
+          </div>
+        </div>
+        <div class="threat-card">
+          <div class="threat-card-icon">🏛️</div>
+          <div class="threat-card-title">Erosion of Trust</div>
+          <div class="threat-card-body">
+            When anything can be faked, nothing can be trusted. Deepfakes are undermining evidence in courts, destabilising journalism, and creating a "liar's dividend" — real footage dismissed as synthetic.
+          </div>
+        </div>
+        <div class="threat-card">
+          <div class="threat-card-icon">🎓</div>
+          <div class="threat-card-title">Academic & Social Manipulation</div>
+          <div class="threat-card-body">
+            From forged testimonials to fabricated social media profiles, AI-generated content is being used to deceive institutions, manufacture social proof, and engineer false consensus online.
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission -->
+      <div class="home-section-title">// why I built this</div>
+      <div class="mission-block">
+        <p>
+          As synthetic media became indistinguishable from reality, I wanted to understand the problem at a technical level —
+          not just as a user, but as a builder. I trained a <strong>convolutional neural network</strong> on a dataset of
+          real photographs and AI-generated images, teaching it to detect the subtle pixel-level artifacts and statistical
+          fingerprints that generative models leave behind.
+        </p>
+        <p>
+          The result is Deep Detect — a tool anyone can use to run an image through the model and get an instant verdict.
+          It won't solve the deepfake crisis alone, but it represents what I believe is the right response: <strong>meet
+          AI with AI</strong>, make detection accessible, and raise public awareness that the images we see online
+          can no longer be taken at face value.
+        </p>
+        <p>
+          The quiz mode exists for the same reason — to demonstrate, firsthand, how genuinely difficult it is for
+          humans to tell the difference. <strong>Try it. You may be surprised.</strong>
+        </p>
+      </div>
+
+      <!-- How it works -->
+      <div class="home-section-title">// how it works</div>
+      <div class="how-it-works-grid">
+        <div class="how-step">
+          <span class="how-step-num">01</span>
+          <div class="how-step-title">Upload</div>
+          <div class="how-step-body">Drop any image into the Analyze tab or pick from the preloaded samples.</div>
+        </div>
+        <div class="how-step">
+          <span class="how-step-num">02</span>
+          <div class="how-step-title">Preprocess</div>
+          <div class="how-step-body">The image is resized to 128×128 and normalised for the CNN's input layer.</div>
+        </div>
+        <div class="how-step">
+          <span class="how-step-num">03</span>
+          <div class="how-step-title">Inference</div>
+          <div class="how-step-body">The TruthLens model outputs a single sigmoid score — probability of being AI-generated.</div>
+        </div>
+        <div class="how-step">
+          <span class="how-step-num">04</span>
+          <div class="how-step-title">Verdict</div>
+          <div class="how-step-body">Results appear instantly with confidence bars for both classes.</div>
+        </div>
+      </div>
+
+    </div>
   </div>
 
   <!-- ANALYZE SECTION -->
-  <div id="section-analyze" class="section active">
+  <div id="section-analyze" class="section">
     <div class="panel">
       <div class="drop-zone" id="drop-zone">
         <input type="file" id="file-input" accept="image/*"/>
@@ -585,11 +918,11 @@
 })();
 
 // ── Tab switching ────────────────────────────────────────────────────────────
-function switchTab(name) {
+function switchTab(name, btn) {
   document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('section-' + name).classList.add('active');
-  event.target.classList.add('active');
+  if (btn) btn.classList.add('active');
 }
 
 // ── File upload + drag/drop ──────────────────────────────────────────────────
@@ -708,7 +1041,8 @@ function switchTabByName(name) {
   document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('section-' + name).classList.add('active');
-  document.querySelector('.tab-btn').classList.add('active');
+  const btn = [...document.querySelectorAll('.tab-btn')].find(b => b.getAttribute('onclick').includes("'" + name + "'"));
+  if (btn) btn.classList.add('active');
 }
 
 loadSamples();
